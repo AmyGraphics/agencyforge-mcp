@@ -1,0 +1,32 @@
+{
+  "name": "agencyforge-mcp",
+  "version": "1.0.0",
+  "description": "AgencyForge - Autonomous AI Automation Agency & Client Services Engineering, Niche & Offer Design, Client Acquisition, Pricing & Retainers, Delivery & Scale Operations MCP. Engineers agency businesses with viability reads and 90-day roadmaps, niche selection (vertical x service matrix, Budget-Authority-Pain filter) with outcome-boxed productized offers, client acquisition (research-first cold outreach, authority content flywheels, partnership channels, discovery call structures), pricing systems (3-option proposals, retainer tier architecture, honest value-based pricing, agreement essentials), and delivery operations (onboarding sequences, project runbooks, difficult-conversation playbooks, subcontract-then-hire capacity math).",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agency",
+    "ai-automation",
+    "client-services",
+    "freelance-agency",
+    "cold-outreach",
+    "retainers",
+    "pricing",
+    "proposals",
+    "niche-selection",
+    "productized-services",
+    "client-acquisition",
+    "b2b-services",
+    "automation-agency",
+    "consulting",
+    "cursor",
+    "claude"
+  ],
+  "homepage": "https://mcp-hub.agentweb-hub.workers.dev/mcp/agencyforge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AmyGraphics/agencyforge-mcp"
+  },
+  "author": "AmyGraphics",
+  "license": "MIT"
+}
